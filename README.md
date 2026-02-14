@@ -1,1 +1,1 @@
-# whack-a-mole-game
+# wack-a-mole-game
